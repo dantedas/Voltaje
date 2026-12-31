@@ -1,0 +1,161 @@
+hola|r|¿Y tú quién eres? Seguro que eres malísimo.
+hola|r|¡Hola, manco! ¿Vienes a perder?
+hola|r|Ni me hables, que estoy practicando.
+hola|t|¡Hola! ¿Todo bien?
+hola|t|Buenas, qué gusto verte por aquí.
+hola|p|Hola. Sí, soy yo, el mejor de la sala.
+hola|p|¿Quieres un autógrafo o qué?
+hola|s|Saludos. Listo para combatir.
+hola|s|Buenas. ¿Calentamos?
+hola|c|Hola.
+reto|r|¡Voy para allá, te voy a destrozar!
+reto|r|¿Tú solo? ¡Ja! Ahora verás.
+reto|t|Yo juego contigo, dame un segundo.
+reto|p|Prepárate, llega la estrella.
+reto|s|Acepto el duelo. Voy.
+reto|c|Voy.
+inicio|r|¡Esta la gano con los ojos cerrados!
+inicio|r|¡Prepárate para llorar!
+inicio|r|¡El que pierda es un manco!
+inicio|t|Suerte a todos.
+inicio|t|A divertirse, ¿eh?
+inicio|p|Miren y aprendan.
+inicio|p|Lástima que me toque con principiantes.
+inicio|s|Concentración. Controlemos el centro.
+inicio|s|Revisen el arma. Empezamos.
+inicio|c|Vale.
+mata|r|¡Toma, manco!
+mata|r|¡A dormir, paquete!
+mata|r|¡Qué malo eres, en serio!
+mata|r|¡Jajaja, ni me viste!
+mata|r|¡Desinstala el juego!
+mata|r|¡Demasiado fácil!
+mata|t|Uy, perdón. Buen intento.
+mata|t|Casi me ganas, ¿eh?
+mata|p|Así juega un campeón.
+mata|p|¿Eso era todo?
+mata|p|Ni despeinado.
+mata|s|Objetivo eliminado.
+mata|s|Uno menos.
+mata|c|Adiós.
+muere|r|¡Es lag! ¡Eso fue lag!
+muere|r|¡Campero! ¡Así no vale!
+muere|r|¡Tienes hacks, te voy a reportar!
+muere|r|¡Le di yo primero, el juego está roto!
+muere|r|¡Mi hermano me movió el ratón!
+muere|r|¡Tuviste suerte, nada más!
+muere|t|¡Buen tiro!
+muere|t|Jaja, me agarraste bien.
+muere|p|Te dejé ganar esa.
+muere|p|Estaba mirando el peinado.
+muere|s|Bien jugado. Ajusto la posición.
+muere|s|Buen disparo. No se repetirá.
+muere|c|Vaya.
+furia|r|¡Ya basta! ¡Odio este juego!
+furia|r|¡Voy a romper el teclado!
+furia|r|¡Se lo voy a decir a mi mamá!
+furia|r|¡Todos contra mí, qué injusto!
+furia|r|¡Eres un tramposo asqueroso!
+furia|r|¡Ahora sí me enojé, prepárate!
+caida|r|¡El piso está mal hecho!
+caida|r|¡Yo no me caí, me empujaron!
+caida|t|Ups, no vi el borde.
+caida|p|Fue a propósito.
+caida|s|Error mío. Cuidado con el borde.
+caida|c|Ay.
+gana|r|¡Gané! ¡Soy el mejor del mundo!
+gana|r|¡Llora, llora, manco!
+gana|t|¡Buena partida! ¿Jugamos otra?
+gana|p|Nadie se sorprende, ¿verdad?
+gana|p|Otra victoria para mi colección.
+gana|s|Victoria. Buen trabajo.
+gana|c|Bien.
+pierde|r|¡Revancha! ¡Ahora mismo! ¡No te vayas!
+pierde|r|¡No vale, mi equipo es malísimo!
+pierde|r|¡Se me trabó el mando!
+pierde|t|Bien jugado, te lo mereces.
+pierde|p|Hoy no traje mi arma buena.
+pierde|s|Derrota aceptada. Buen duelo.
+pierde|c|Otra.
+insulto|r|¡Manco lo serás tú!
+insulto|r|¡Mira quién habla, el rey de los paquetes!
+insulto|r|¡Cállate, llorón, que no das ni una!
+insulto|r|¡Repítelo en un duelo, a ver si te atreves!
+insulto|t|Ey, tranquilo, es solo un juego.
+insulto|t|Jaja, algún día mejoraré.
+insulto|p|La envidia te queda fatal.
+insulto|p|Habla cuando ganes algo.
+insulto|s|Las palabras no suman puntos.
+insulto|s|Demuéstralo en la arena.
+insulto|c|Bueno.
+cubre|r|¡Uf, siempre te tengo que salvar!
+cubre|r|¡Ya voy, manco, no te mueras!
+cubre|t|¡Voy contigo, te cubro!
+cubre|p|Tranquilo, tu héroe está aquí.
+cubre|s|Te cubro. Avanza.
+cubre|c|Vale.
+ataca|r|¡Por fin! ¡A destrozarlos!
+ataca|r|¡Quítate, que voy yo!
+ataca|t|¡Vamos allá!
+ataca|p|Mira cómo se hace.
+ataca|s|Recibido. Atacando.
+ataca|c|Voy.
+ven|r|¡Ya voy, qué pesado!
+ven|r|¿Qué quieres ahora?
+ven|t|Voy para allá.
+ven|p|Llega la escolta de lujo.
+ven|s|Voy a tu posición.
+ven|c|Voy.
+quieto|r|¡Qué aburrido, pero bueno!
+quieto|t|Me quedo aquí.
+quieto|p|Posaré mientras espero.
+quieto|s|Mantengo la posición.
+quieto|c|Vale.
+niega|r|¡Tú no me mandas, manco!
+niega|r|¡Jaja, soy tu rival, tonto!
+niega|t|Lo siento, voy con el otro equipo.
+niega|p|Yo no recibo órdenes.
+niega|s|Negativo. Somos rivales.
+niega|c|No.
+perdon|r|¡Pues que no se repita!
+perdon|r|¡No estoy enojado, tú estás enojado!
+perdon|t|No pasa nada, de verdad.
+perdon|p|Te perdono, soy generoso.
+perdon|s|Disculpa aceptada.
+perdon|c|Bien.
+revancha|r|¡Eso! ¡Ahora te voy a humillar!
+revancha|r|¡Cuando quieras, donde quieras!
+revancha|t|¡Claro, otra!
+revancha|p|¿Quieres perder otra vez?
+revancha|s|Acepto. A la arena.
+revancha|c|Vale.
+lag|r|¡Yo tengo lag, por eso pierdo!
+lag|r|¡Hacks los tuyos!
+lag|t|A mí me va bien.
+lag|p|No es lag, es talento.
+lag|s|Conexión estable por aquí.
+lag|c|No.
+halago|r|¡Obvio, soy un crack!
+halago|r|¡Aprende, que es gratis!
+halago|t|¡Gracias! Tú también juegas bien.
+halago|p|Lo sé, me lo dicen mucho.
+halago|s|Gracias. Sigamos así.
+halago|c|Gracias.
+nombre|r|¡Soy el más pro, apréndetelo!
+nombre|r|¡Bot tu abuela!
+nombre|t|Soy un bot, pero de los simpáticos.
+nombre|p|Soy una leyenda, con eso basta.
+nombre|s|Soy tu rival de entrenamiento.
+nombre|c|Nadie.
+ayuda|r|¡Aprende a apuntar, para empezar!
+ayuda|t|Usa el impulso y salta: irás mucho más rápido.
+ayuda|p|Fíjate en mí y copia.
+ayuda|s|Desliza al caer y no pierdas velocidad.
+ayuda|c|Dispara.
+nada|r|¿Qué dices? No te entiendo nada.
+nada|r|¡Menos hablar y más jugar!
+nada|t|Jaja, puede ser.
+nada|t|No te entendí bien, ¿me lo repites?
+nada|p|Interesante, pero hablemos de mí.
+nada|s|No te copio. Repite.
+nada|c|Mm.
